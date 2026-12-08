@@ -1,1 +1,9 @@
-console.log("By December 2027, an AI agent will autonomously manage over $1B in on-chain assets, and the SEC will issue its first custody rule written for agents, not humans.");
+const horizon = "By December 2027";
+const agents =
+  "an AI agent will autonomously manage over $10B in on-chain assets";
+const regulator =
+  "and the SEC will license the first non-human custodian — a wallet, not a firm";
+
+const line = `${horizon}, ${agents}, ${regulator}.`;
+
+console.log(line);
